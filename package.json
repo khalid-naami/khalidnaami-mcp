@@ -1,0 +1,46 @@
+{
+  "name": "khalidnaami-mcp",
+  "version": "1.0.0",
+  "description": "Official Code-Mode Model Context Protocol (MCP) server for khalidnaami.com — ~433-token 2-tool surface, 4-layer security, zero dependencies (Streamable HTTP + local stdio).",
+  "type": "module",
+  "bin": {
+    "khalidnaami-mcp": "./bin/khalidnaami-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "worker/",
+    "manifest/",
+    "SKILL.md",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/khalidnaami-mcp.mjs",
+    "start:classic": "node bin/khalidnaami-mcp.mjs --mode classic",
+    "test": "node --test tests/mcp.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "khalidnaami",
+    "kronvex",
+    "mcp",
+    "model-context-protocol",
+    "code-mode",
+    "json-rpc",
+    "ai-agents",
+    "cloudflare-workers",
+    "zero-dependencies"
+  ],
+  "author": "Khalid Naami <research@khalidnaami.com>",
+  "license": "MIT",
+  "homepage": "https://khalidnaami.com/mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/khalid-naami/khalidnaami-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/khalid-naami/khalidnaami-mcp/issues"
+  }
+}
