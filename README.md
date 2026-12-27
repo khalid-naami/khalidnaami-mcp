@@ -1,6 +1,6 @@
 # khalidnaami-mcp
 
-Official **Code-Mode Model Context Protocol (MCP)** server for **[khalidnaami.com](https://khalidnaami.com)** — built by [Khalid Naami](https://khalidnaami.com), Founder of [KRONVEX](https://kronvex.org).
+Official **Code-Mode Model Context Protocol (MCP)** server for **[khalidnaami.com](https://khalidnaami.com)** — built by [Khalid Naami](https://khalidnaami.com) ([LinkedIn](https://www.linkedin.com/in/khalid-naami/)), Founder & CEO of [KRONVEX](https://kronvex.org) ([LinkedIn](https://www.linkedin.com/company/kronvex-org/)).
 
 [![Live Endpoint](https://img.shields.io/badge/Live%20MCP-mcp.khalidnaami.com%2Fmcp-0ea5e9?style=for-the-badge)](https://mcp.khalidnaami.com/mcp)
 [![Token Footprint](https://img.shields.io/badge/Code%20Mode-~433%20tokens-10b981?style=for-the-badge)](https://khalidnaami.com/mcp)
