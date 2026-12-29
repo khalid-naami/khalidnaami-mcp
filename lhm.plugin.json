@@ -1,0 +1,195 @@
+{
+  "author": "Khalid Naami",
+  "authorUrl": "https://khalidnaami.com",
+  "category": "developer",
+  "cloudEndpoint": "https://mcp.khalidnaami.com/mcp",
+  "description": "Official Code-Mode MCP server for khalidnaami.com — query 26 quantitative finance & AI articles, 200 curated books, resume, and KRONVEX / Dashboard Options v3 projects in ~433 tokens (read-only Streamable HTTP + 0-dep stdio).",
+  "homepage": "https://khalidnaami.com/mcp/",
+  "icon": "https://khalidnaami.com/favicon.png",
+  "identifier": "khalid-naami-khalidnaami-mcp",
+  "localizations": [
+    {
+      "locale": "ar",
+      "name": "خادم Khalid Naami MCP",
+      "description": "خادم MCP الرسمي بوضع Code Mode لموقع khalidnaami.com — للبحث والاستعلام في 26 مقالاً في التمويل الكمي والذكاء الاصطناعي و200 كتاب والسيرة الذاتية ومشاريع KRONVEX وDashboard Options v3 بحوالي 433 توكن فقط."
+    },
+    {
+      "locale": "fr-FR",
+      "name": "Khalid Naami MCP",
+      "description": "Serveur MCP officiel en Mode Code pour khalidnaami.com — interrogez 26 articles en finance quantitative et IA, 200 livres, le CV et les projets KRONVEX / Dashboard Options v3 en ~433 tokens."
+    }
+  ],
+  "name": "Khalid Naami MCP",
+  "prompts": [
+    {
+      "name": "khalidnaami_bio_brief",
+      "description": "Generate a concise, verified biography of Khalid Naami, Founder & CEO of KRONVEX.",
+      "arguments": [
+        {
+          "name": "focus",
+          "description": "Optional focus (kronvex, quant, education, projects)",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "search_quant_research",
+      "description": "Find and synthesize Khalid Naami articles on quantitative finance, Python/C++, or global macro.",
+      "arguments": [
+        {
+          "name": "topic",
+          "description": "Topic keyword (e.g. Polars, Numba, Repo Fails, Bond Yields)",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "recommend_books",
+      "description": "Recommend books from Khalid Naami curated reading lists by topic or author.",
+      "arguments": [
+        {
+          "name": "topic",
+          "description": "Topic or author keyword (e.g. Taleb, AI, startups, markets)",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "resources": [
+    {
+      "name": "Khalid Naami & KRONVEX Profile",
+      "uri": "khalidnaami://profile",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "Published Research & Engineering Blog Index",
+      "uri": "khalidnaami://blog",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "Books Library (Already Read & To Read)",
+      "uri": "khalidnaami://books",
+      "mimeType": "application/json"
+    },
+    {
+      "name": "Resume (Experience, Education & Articles)",
+      "uri": "khalidnaami://resume",
+      "mimeType": "application/json"
+    }
+  ],
+  "tags": [
+    "khalidnaami",
+    "kronvex",
+    "mcp",
+    "code-mode",
+    "quantitative-finance",
+    "macroeconomics",
+    "ai-agents",
+    "research",
+    "zero-dependencies"
+  ],
+  "tools": [
+    {
+      "name": "khalidnaami_search",
+      "description": "Fuzzy search across khalidnaami.com: quantitative finance & AI blog posts, 200+ books (already-read & to-read), resume (experience, education, articles), projects, and pages.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Search keywords"
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "all",
+              "blog",
+              "books",
+              "resume",
+              "experience",
+              "education",
+              "articles",
+              "projects",
+              "pages"
+            ]
+          },
+          "limit": {
+            "type": "number",
+            "description": "Max results 1-25 (default 10)"
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional fields to project"
+          }
+        },
+        "required": [
+          "query"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    },
+    {
+      "name": "khalidnaami_query",
+      "description": "Structured single-round-trip dataset query across khalidnaami.com (profile, kronvex, projects, timeline, blog, post, books_read, books_to_read, experience, education, articles, pages) with optional filter, slug, and field projection.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "dataset": {
+            "type": "string",
+            "enum": [
+              "profile",
+              "kronvex",
+              "projects",
+              "timeline",
+              "blog",
+              "post",
+              "books_read",
+              "books_to_read",
+              "experience",
+              "education",
+              "articles",
+              "pages"
+            ]
+          },
+          "slug": {
+            "type": "string",
+            "description": "Required when dataset=\"post\" to read one full article markdown body"
+          },
+          "filter": {
+            "type": "string",
+            "description": "Optional case-insensitive substring filter"
+          },
+          "fields": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Optional list of fields to project"
+          },
+          "limit": {
+            "type": "number",
+            "description": "Max rows 1-50 (default 10)"
+          }
+        },
+        "required": [
+          "dataset"
+        ]
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "idempotentHint": true,
+        "openWorldHint": false
+      }
+    }
+  ],
+  "version": "1.0.0"
+}

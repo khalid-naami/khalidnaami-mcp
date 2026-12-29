@@ -79,7 +79,7 @@ node bin/khalidnaami-mcp.mjs --mode classic
 npm test
 ```
 
-- **Web Playground:** [https://khalidnaami.com/mcp](https://khalidnaami.com/mcp)
+- **Web Playground:** [https://khalidnaami.com/mcp/](https://khalidnaami.com/mcp/)
 - **Discovery Manifest:** [https://khalidnaami.com/.well-known/mcp.json](https://khalidnaami.com/.well-known/mcp.json)
 - **Agent Skill:** [SKILL.md](./SKILL.md)
-- **Official Rust CLI:** [khalidnaami-cli](https://github.com/khalid-naami/khalidnaami-cli)
+- **Official Terminal CLI:** [khalidnaami-cli](https://github.com/khalid-naami/khalidnaami-cli)
