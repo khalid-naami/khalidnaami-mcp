@@ -3,9 +3,11 @@
 Official **Code-Mode Model Context Protocol (MCP)** server for **[khalidnaami.com](https://khalidnaami.com)** — built by [Khalid Naami](https://khalidnaami.com) ([LinkedIn](https://www.linkedin.com/in/khalid-naami/)), Founder & CEO of [KRONVEX](https://kronvex.org) ([LinkedIn](https://www.linkedin.com/company/kronvex-org/)).
 
 [![Live Endpoint](https://img.shields.io/badge/Live%20MCP-mcp.khalidnaami.com%2Fmcp-0ea5e9?style=for-the-badge)](https://mcp.khalidnaami.com/mcp)
-[![Token Footprint](https://img.shields.io/badge/Code%20Mode-~433%20tokens-10b981?style=for-the-badge)](https://khalidnaami.com/mcp)
+[![Token Footprint](https://img.shields.io/badge/Code%20Mode-~433%20tokens-10b981?style=for-the-badge)](https://khalidnaami.com/mcp/)
 [![Zero Dependencies](https://img.shields.io/badge/Dependencies-0%20Deps-111827?style=for-the-badge)](./package.json)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6366f1?style=for-the-badge)](./LICENSE)
+
+[![MCP Badge](https://lobehub.com/badge/mcp/khalid-naami-khalidnaami-mcp)](https://lobehub.com/mcp/khalid-naami-khalidnaami-mcp)
 
 ---
 
@@ -80,6 +82,7 @@ npm test
 ```
 
 - **Web Playground:** [https://khalidnaami.com/mcp/](https://khalidnaami.com/mcp/)
+- **LobeHub Marketplace:** [https://lobehub.com/mcp/khalid-naami-khalidnaami-mcp](https://lobehub.com/mcp/khalid-naami-khalidnaami-mcp)
 - **Discovery Manifest:** [https://khalidnaami.com/.well-known/mcp.json](https://khalidnaami.com/.well-known/mcp.json)
 - **Agent Skill:** [SKILL.md](./SKILL.md)
 - **Official Terminal CLI:** [khalidnaami-cli](https://github.com/khalid-naami/khalidnaami-cli)
